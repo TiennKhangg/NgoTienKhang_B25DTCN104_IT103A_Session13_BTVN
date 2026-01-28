@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khóa học của tôi</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+        }
+
+        .header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        .logo img {
+            width: 180px;
+        }
+
+        .nav {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            font-size: 18px;
+            color: #A1A5AB;
+            padding: 10px 20px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .nav a:hover {
+            background-color: #e5e5e5;
+            color: #5753EA;
+        }
+
+        .nav a.active {
+            background-color: #EEF0FF;
+            color: #5A5AF0;
+            font-weight: 600;
+        }
+
+        .user {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .user img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .user span {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .main {
+            width: 100%;
+            background-color: #5651E9;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .main h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .main p {
+            font-size: 18px;
+            color: #E2E1FC;
+        }
+
+        @media (max-width: 750px) {
+
+            .header {
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .nav a {
+                font-size: 18px;
+            }
+
+            .user {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .main h1 {
+                font-size: 26px;
+            }
+
+            .main p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="#" alt="Logo">
+        </div>
+
+        <nav class="nav">
+            <a href="#">Trang chủ</a>
+            <a href="#">Khóa học</a>
+            <a href="#" class="active">Khóa học của tôi</a>
+            <a href="#">Liên hệ</a>
+        </nav>
+
+        <div class="user">
+            <img src="./Anh Khangggg.jpg" alt="User">
+            <span>Ngô Tiến Khang</span>
+        </div>
+    </header>
+
+    <section class="main">
+        <h1>Khóa Học Của Tôi</h1>
+        <p>Tiếp tục hành trình học tập và phát triển kỹ năng của bạn</p>
+    </section>
+
+</body>
+</html>
